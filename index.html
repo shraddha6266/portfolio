@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shraddha Sahu | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Shraddha<span>.</span></a>
+
+            <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Shraddha Sahu</span></h1>
+
+            <h2>I'm a <span id="typing"></span></h2>
+
+            <p class="hero-description">
+                I am a Computer Science student passionate about
+                technology, coding and creating innovative projects.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="circle">
+                <span>👩‍💻</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="about section" id="about">
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-box">
+            <h3>Computer Science & IT Student</h3>
+
+            <p>
+                Hello! My name is Shraddha Sahu. I am pursuing
+                B.Tech in Computer Science and Information Technology.
+                I enjoy learning programming languages and building
+                creative web applications.
+            </p>
+
+            <p>
+                My goal is to become a skilled software developer
+                and contribute to innovative technology projects.
+            </p>
+        </div>
+    </section>
+
+    <section class="skills section" id="skills">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skill-container">
+            <div class="skill-card">HTML <span>🌐</span></div>
+            <div class="skill-card">CSS <span>🎨</span></div>
+            <div class="skill-card">JavaScript <span>⚡</span></div>
+            <div class="skill-card">Python <span>🐍</span></div>
+            <div class="skill-card">Java <span>☕</span></div>
+            <div class="skill-card">C++ <span>💻</span></div>
+        </div>
+    </section>
+
+    <section class="projects section" id="projects">
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <div class="project-icon">🏦</div>
+                <h3>Banking Management System</h3>
+                <p>
+                    A banking application designed to manage
+                    customer accounts and banking operations.
+                </p>
+                <span class="tag">Java</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🎓</div>
+                <h3>College Complaint System</h3>
+                <p>
+                    A web-based system where students can
+                    submit and track college complaints.
+                </p>
+                <span class="tag">Python</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🌐</div>
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A responsive personal website to showcase
+                    my skills, education and projects.
+                </p>
+                <span class="tag">HTML CSS JS</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact section" id="contact">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <p id="form-message"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Shraddha Sahu | Made with ❤️</p>
+    </footer>
+
+    <button id="top-btn" title="Go to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
